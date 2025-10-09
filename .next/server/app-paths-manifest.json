@@ -1,1 +1,10 @@
-{}
+{
+  "/home/page": "app/home/page.js",
+  "/login/page": "app/login/page.js",
+  "/produto-notafiscal/page": "app/produto-notafiscal/page.js",
+  "/cadastro-produtos/page": "app/cadastro-produtos/page.js",
+  "/mov-financeira/page": "app/mov-financeira/page.js",
+  "/api/produtos_notafiscal/route": "app/api/produtos_notafiscal/route.js",
+  "/api/Home/route": "app/api/Home/route.js",
+  "/api/Login/route": "app/api/Login/route.js"
+}

@@ -277,7 +277,7 @@ export default function ProdutoNotaFiscalPage() {
 
               <div style={{ display: 'flex', gap: '24px', justifyContent: 'space-between', marginTop: '18px' }}>
                 <button className="btn red" onClick={handleCancelar}>
-                  Cancelar ❗
+                  Cancelar !
                 </button>
                 <button className="btn green" onClick={handleFinalizar}>
                   Finalizar $

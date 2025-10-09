@@ -36,7 +36,7 @@ export default function Sidebar() {
 
   return (
     <aside className="aside">
-      <div className="brand">NF Easy</div>
+      <div className="brand"></div>
       <Link 
         href="/produto-notafiscal" 
         className="navbtn"
@@ -58,9 +58,29 @@ export default function Sidebar() {
       >
         Financeiro
       </Link>
+
+    <div className='sidebar-footer'>
+            <Link 
+        href="/home" 
+        className="iconbtn"
+        onClick={(e) => handleNavClick(e, '/home')}
+      >
+          <div>
+            <img
+              src="/img/Vector.png"
+              alt="Home-page"
+            />
+          </div>
+      </Link>
       <button className="iconbtn" onClick={handleLogout}>
-        ⤴
+          <div>
+            <img
+              src="/img/icon.png"
+              alt="logout"
+            />
+          </div>
       </button>
+    </div>
     </aside>
   );
 }
